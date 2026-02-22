@@ -8,9 +8,9 @@ A thread-safe, high-performance concurrent cache implementation using fine-grain
 - **Policies**: LRU/LFU eviction logic.
 - **Monitoring**: Performance metrics and structured logging.
 
-## Usage
-```python
-from src.core.cache import ConcurrentCache
-cache = ConcurrentCache(capacity=100)
-cache.put("key", "value")
-```
+## Roadmap
+- [x] Phase 1: Basic thread-safe cache with LRU (Python prototype).
+- [x] Phase 2: Rust implementation using `DashMap` for lock-free reads and fine-grained locking.
+- [ ] Phase 3: Implement distributed cache sharding.
+- [ ] Phase 4: Persistence layer with Write-Ahead Logging (WAL).
+- [ ] Phase 5: WASM bindings for edge computing deployment.
